@@ -23,4 +23,4 @@ If you are developing a production application, we recommend using TypeScript wi
 1. Завантажте збірку **NW.js SDK** для вашої операційної системи з офіційного сайту `nwjs.io/downloads`.
 2. Розпакуйте архів поза репозиторієм (наприклад, у `~/nwjs/nwjs.app` на macOS або `C:\nwjs` на Windows).
 3. У теці `frontend/` виконайте production-збірку командою `npm run build` (у `frontend/vite.config.js` має бути вказано `base: "./"`, а маніфест `package.json` розміщено в `frontend/public/`).
-4. Перейдіть у теку `dist` і запустіть контейнер із крапкою: `cd dist && ~/nwjs/nwjs.app/Contents/MacOS/nwjs .` (для швидкого запуску додано скрипт `npm run desktop` у `frontend/package.json`).
+4. Перейдіть у теку `dist` і запустіть контейнер із крапкою: `cd dist && ~/nwjs/nwjs.app/Contents/MacOS/nwjs .` (для швидкого запуску додано скрипт `npm run desktop` у `frontend/package.json`).  4
