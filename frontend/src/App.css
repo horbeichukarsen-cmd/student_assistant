@@ -19,6 +19,16 @@ body {
   margin: 0 auto;
 }
 
+.storage-status {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0 0 1rem;
+}
+
+.storage-error {
+  color: #b71c1c;
+}
+
 /* Header */
 .app-header {
   display: flex;
